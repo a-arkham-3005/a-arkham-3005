@@ -14,9 +14,9 @@
 
 – [**Cloudfile**](https://github.com/a-arkham-3005/cloudfile) — облачное хранилище с мобильным приложением, FTP-сервером и сервером баз данных
 
-- [**1C+Web for Pizzeria**](https://github.com/a-arkham-3005/1cwebpizzeria) — решение для абстрактной пиццерии на 1С с интеграцией веб-сайта для клиентов
+– [**1C+Web for Pizzeria**](https://github.com/a-arkham-3005/1cwebpizzeria) — решение для абстрактной пиццерии на 1С с интеграцией веб-сайта для клиентов
 
-- [**City Sorter**](https://github.com/strazivari/AstonModule_5/tree/feature/darwin) — моя ветка в проекте по созданию программы для работы со списком городов
+– [**City Sorter**](https://github.com/strazivari/AstonModule_5/tree/feature/darwin) — моя ветка в проекте по созданию программы для работы со списком городов
 
 ## Связаться со мной:
 [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/a-arkham-3005)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/telegram.svg' alt='telegram' height='40'>](https://t.me/@Alex66400)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/vk.svg' alt='vk' height='40'>](https://m.vk.com/rcs66400)  
